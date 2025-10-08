@@ -1,11 +1,6 @@
 # 🚗 Vehicle Predictive Maintenance System  
 > Machine Learning–Driven Fault Detection for Vehicle Components  
 
-![Predictive Maintenance Banner](https://img.shields.io/badge/AI-Predictive%20Maintenance-blue?style=for-the-badge)  
-![Python](https://img.shields.io/badge/Python-3.10+-yellow?style=for-the-badge&logo=python)  
-![Scikit-Learn](https://img.shields.io/badge/ScikitLearn-ML-orange?style=for-the-badge&logo=scikitlearn)  
-![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
-
 ---
 
 ## 🧠 Overview  
@@ -62,3 +57,4 @@ python main.py
 🧩 Expand to battery and suspension systems
 
 🧠 Combine with Neo4j Graph RAG for relationship-based reasoning
+
